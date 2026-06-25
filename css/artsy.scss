@@ -1,0 +1,121 @@
+.menu-parent-container{
+    position: absolute;
+    width: 100%;
+    height: 2cm;
+    top: 0;
+}
+.menu-parent{
+    position: relative;
+    width: 100%;
+    height: 2cm;
+}
+.menu-header-container{
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 2cm;
+    background: black;
+    .menu-header{
+        position: relative;
+        width: 100%;
+        .menu-header-list{
+            position: relative;
+            display: flex;
+            flex-direction: row;
+            width: 90%;
+            list-style-type: none;
+            padding: unset;
+            margin: auto;
+            .menu-header-list-item{
+                position: relative;
+                display: block;
+                width: 33%;
+                height: 2cm;
+                //border: 2px solid red;
+            }
+            .menu-header-list-item:nth-child(1){
+                position: relative;
+                display: flex;
+                align-items: center;
+                .menu-bar-container{
+                    position: absolute;
+                    width: 1cm;
+                    height: 1cm;
+                    //border: 1px solid white;
+                    margin-top: auto;
+                    margin-bottom: auto;
+                    .menu-bar-list{
+                        position: relative;
+                        width: 1cm;
+                        height: 1cm;
+                        list-style-type: none;
+                        padding: unset;
+                        margin: unset;
+                        .menu-bar-list-item{
+                            position: absolute;
+                            width: 90%;
+                            height: 3px;
+                            background: white;
+                            border-radius: 100px;
+                        }
+                        .menu-bar-list-item:nth-child(1){
+                            left: 50%;
+                            top: 35%;
+                            transform: translate(-50%,-35%);
+                        }
+                        .menu-bar-list-item:nth-child(2){
+                            left: 50%;
+                            bottom: 35%;
+                            transform: translate(-50%,-35%);
+                        }
+                    }
+                }
+            }
+            .menu-header-list-item:nth-child(2){
+                position: relative;
+                display: flex;
+                align-items: center;
+                height: 2cm;
+                //background: red;
+                .menu-header-sitename-link{
+                    position: relative;
+                    display: flex;
+                    width: auto;
+                    margin: auto;
+                    padding: 10px;
+                    text-decoration: unset;
+                    .menu-header-sitename{
+                        margin: auto;
+                        color: white;
+                        font-weight: 900;
+                        font-size: 1.15em;
+                    }
+                }
+            }
+            .menu-header-list-item:nth-child(3){
+                position: relative;
+                display: flex;
+                align-items: center;
+                .menu-search-container{
+                    position: absolute;
+                    width: 1cm;
+                    height: 1cm;
+                    border: 1px solid white;
+                    margin-top: auto;
+                    margin-bottom: auto;
+                    right: 0;
+                }
+            }
+
+        }
+    }
+}
+.menu-body-container{
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    height: 100vh;
+    top: 0;
+    background: rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(10px);
+}
